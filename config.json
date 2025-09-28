@@ -1,0 +1,31 @@
+{
+  "osm": {
+    "location_name": "Ikeja, Nigeria",
+    "destination_folder": "data/raw",
+    "timeout": 300,
+    "tags": {
+      "building": true,
+      "highway": true,
+      "amenity": true,
+      "landuse": true,
+      "natural": true
+    }
+  },
+  "cleaning": {
+    "target_crs": "EPSG:4326",
+    "standardize_columns": true
+  },
+  "postgis": {
+    "user": "postgres",
+    "password": "password",
+    "host": "localhost",
+    "port": 5432,
+    "database": "gis_db",
+    "schema": "public",
+    "table_name": "osm_data",
+    "if_exists": "replace",
+    "chunk_size": 5000,
+    "geometry_type": "GEOMETRY",
+    "create_index": true
+  }
+}

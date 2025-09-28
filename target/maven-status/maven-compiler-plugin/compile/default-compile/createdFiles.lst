@@ -1,0 +1,10 @@
+com/example/osm/config/OsmConfig.class
+com/example/osm/config/PostgisConfig.class
+com/example/osm/database/PostgisLoader.class
+com/example/osm/config/CleaningConfig.class
+com/example/osm/config/PipelineConfig.class
+com/example/osm/cleaner/CleanedOsmFeature.class
+com/example/osm/downloader/OsmDownloader.class
+com/example/osm/downloader/OsmFeature.class
+com/example/osm/cleaner/OsmDataCleaner.class
+com/example/osm/OsmPipeline.class

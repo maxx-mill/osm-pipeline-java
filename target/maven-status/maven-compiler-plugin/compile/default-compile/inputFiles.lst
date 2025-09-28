@@ -1,0 +1,10 @@
+/home/mills/osm-pipeline-java/src/main/java/com/example/osm/downloader/OsmDownloader.java
+/home/mills/osm-pipeline-java/src/main/java/com/example/osm/OsmPipeline.java
+/home/mills/osm-pipeline-java/src/main/java/com/example/osm/config/CleaningConfig.java
+/home/mills/osm-pipeline-java/src/main/java/com/example/osm/config/OsmConfig.java
+/home/mills/osm-pipeline-java/src/main/java/com/example/osm/config/PipelineConfig.java
+/home/mills/osm-pipeline-java/src/main/java/com/example/osm/cleaner/CleanedOsmFeature.java
+/home/mills/osm-pipeline-java/src/main/java/com/example/osm/config/PostgisConfig.java
+/home/mills/osm-pipeline-java/src/main/java/com/example/osm/cleaner/OsmDataCleaner.java
+/home/mills/osm-pipeline-java/src/main/java/com/example/osm/database/PostgisLoader.java
+/home/mills/osm-pipeline-java/src/main/java/com/example/osm/downloader/OsmFeature.java
